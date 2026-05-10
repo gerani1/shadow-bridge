@@ -1,0 +1,81 @@
+/* ── ShadowBridge Design Tokens (Superbridge Aesthetic) ────────────────────────
+   Inspired by Superbridge: Deep purples, high contrast, very rounded corners.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* ── Backgrounds ── */
+  --bg-base:     #050508;
+  --bg-surface:  #111116;
+  --bg-elevated: #1A1A22;
+  --bg-overlay:  #22222C;
+  
+  /* Superbridge Purple Glow */
+  --bg-gradient: radial-gradient(circle at bottom, #3D007A 0%, #050508 70%);
+
+  /* ── Borders ── */
+  --border-subtle:  #1A1A22;
+  --border-default: #262630;
+  --border-strong:  #3F3F4D;
+  --border-focus:   #9F7AEA;
+
+  /* ── Primary accent (Purple) ── */
+  --accent-primary:       #9F7AEA;
+  --accent-primary-hover: #B794F4;
+  --accent-primary-muted: rgba(159, 122, 234, 0.12);
+  --accent-primary-ring:  rgba(159, 122, 234, 0.25);
+
+  /* ── Chain accents ── */
+  --accent-eth:   #627EEA;
+  --accent-base:  #0052FF;
+  --accent-arb:   #28A0F0;
+
+  /* ── Semantic status ── */
+  --accent-success:        #38A169;
+  --accent-success-muted:  rgba(56, 161, 105, 0.12);
+  --accent-error:          #E53E3E;
+  --accent-error-muted:    rgba(229, 62, 62, 0.12);
+  --accent-warning:        #DD6B20;
+  --accent-warning-muted:  rgba(221, 107, 32, 0.12);
+
+  /* ── Typography ── */
+  --text-primary:   #FFFFFF;
+  --text-secondary: #A0A0B0;
+  --text-muted:     #718096;
+  --text-on-accent: #000000;
+
+  /* ── Radius (Large for Superbridge feel) ── */
+  --radius-xs:  4px;
+  --radius-sm:  8px;
+  --radius-md:  12px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+  --radius-2xl: 32px;
+
+  /* ── Shadows ── */
+  --shadow-sm:    0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md:    0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg:    0 24px 64px rgba(0, 0, 0, 0.7);
+  --shadow-focus: 0 0 0 4px var(--accent-primary-ring);
+
+  /* ── Transitions ── */
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="light"] {
+  --bg-base:     #F7FAFC;
+  --bg-surface:  #FFFFFF;
+  --bg-elevated: #EDF2F7;
+  --bg-overlay:  #E2E8F0;
+  --bg-gradient: none;
+
+  --border-subtle:  #EDF2F7;
+  --border-default: #E2E8F0;
+  --border-strong:  #CBD5E0;
+  --border-focus:   #9F7AEA;
+
+  --text-primary:   #1A202C;
+  --text-secondary: #4A5568;
+  --text-muted:     #718096;
+}
